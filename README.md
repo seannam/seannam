@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm a software engineer with 7+ YOE, a startup CTO, and a serial indiemaker.
+I'm a software engineer with 7+ YOE, former startup CTO, and a serial indiemaker.
 
 Passion Project
 
@@ -9,9 +9,6 @@ Passion Project
 Mobile Apps/Games:
 
 - https://apps.apple.com/us/developer/indiecraft-llc/id1751436183
-- https://apps.apple.com/us/app/boba-tycoon-idle-tea-shop/id6758029554
-- https://apps.apple.com/us/app/farm-blast-match-3/id6504728405
-- https://apps.apple.com/us/app/100-colorful-balls-and-fun/id886715752
 
 Agentic Engineering
 
@@ -19,11 +16,11 @@ Agentic Engineering
 
 Products I've built:
 
-- https://indiepanel.net/
-- https://indiemetrics.net/
 - https://notepulse.net/
-- https://www.proofpulse.net/
-- https://pixsnap.dev/
+- [IndiePanel - Shut Down](https://indiepanel.net/)
+- [IndieMetrics - Shut Down](https://indiemetrics.net/)
+- [ProofPulse - Shut Down](https://www.proofpulse.net/)
+- [PixSnap - Shut Down](https://pixsnap.dev/)
 
 
 ![](https://komarev.com/ghpvc/?username=seannam)
